@@ -6,7 +6,7 @@
                 <eventTime>2021-05-27T14:00:00.000+01:00</eventTime>
                 <eventTimeZoneOffset>+01:00</eventTimeZoneOffset>
                 <epcList>
-                    <epc>https://id.example.com/8003/030013450007718765</epc>
+                    <epc>https://id.example.com/8003/030013450007768765</epc>
                 </epcList>
                 <action>OBSERVE</action>
                 <bizStep>https://ref.gs1.org/cbv/BizStep-sensor_reporting</bizStep>
@@ -29,7 +29,7 @@
                 <parentID>urn:epc:id:sgtin:952001.1012345.22222223333</parentID>
                 <childEPCs>
                     <epc>urn:epc:id:sgtin:9520001.012346.10000001001</epc>
-                </childEPCs>
+                 </childEPCs>
                 <action>DELETE</action>
                 <bizStep>urn:epcglobal:cbv:bizstep:unpacking</bizStep>
                 <disposition>urn:epcglobal:cbv:disp:in_progress</disposition>
