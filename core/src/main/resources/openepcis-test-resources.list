@@ -30,6 +30,7 @@
 /2.0/EPCIS/JSON/Capture/Documents/AssociationEvent_with_sensorData.json
 /2.0/EPCIS/JSON/Capture/Documents/AssociationEvent_with_userExtensions.json
 /2.0/EPCIS/JSON/Capture/Documents/Combination_of_different_event.json
+/2.0/EPCIS/JSON/Capture/Documents/CurieInIriFields.json
 /2.0/EPCIS/JSON/Capture/Documents/CurieString_document.json
 /2.0/EPCIS/JSON/Capture/Documents/JumbledFieldsOrder.json
 /2.0/EPCIS/JSON/Capture/Documents/Namespaces_at_different_level.json
@@ -97,6 +98,7 @@
 /2.0/EPCIS/XML/Capture/Documents/AssociationEvent_with_sensorData.xml
 /2.0/EPCIS/XML/Capture/Documents/AssociationEvent_with_userExtensions.xml
 /2.0/EPCIS/XML/Capture/Documents/Combination_of_different_event.xml
+/2.0/EPCIS/XML/Capture/Documents/CurieInIriFields.xml
 /2.0/EPCIS/XML/Capture/Documents/CurieString_document.xml
 /2.0/EPCIS/XML/Capture/Documents/JumbledFieldsOrder.xml
 /2.0/EPCIS/XML/Capture/Documents/Namespace_document.xml

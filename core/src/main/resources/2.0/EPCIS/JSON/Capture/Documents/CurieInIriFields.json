@@ -1,0 +1,57 @@
+{
+    "@context": [
+	"https://ref.gs1.org/standards/epcis/epcis-context.jsonld",
+	{
+	    "example": "https://ns.example.com/epcis/"
+	}
+    ],
+    "type": "EPCISDocument",
+    "schemaVersion": "2.0",
+    "creationDate": "2024-01-01T00:00:00Z",
+    "epcisBody": {
+	"eventList": [
+	    {
+		"type": "ObjectEvent",
+		"eventTime": "2024-01-01T00:00:00Z",
+		"eventTimeZoneOffset": "+00:00",
+		"epcList": [
+		    "https://id.gs1.org/01/09521234000013/21/1"
+		],
+		"action": "OBSERVE",
+		"bizStep": "example:checking",
+		"readPoint": {
+		    "id": "example:dock1"
+		},
+		"bizLocation": {
+		    "id": "geo:42.698334,23.319941"
+		},
+		"bizTransactionList": [
+		    {
+			"type": "po",
+			"bizTransaction": "example:po1"
+		    }
+		],
+		"sourceList": [
+		    {
+			"type": "cbv:my_own_party",
+			"source": "example:party1"
+		    }
+		],
+		"sensorElementList": [
+		    {
+			"sensorMetadata": {
+			    "deviceID": "example:dev1"
+			},
+			"sensorReport": [
+			    {
+				"type": "Temperature",
+				"value": 1
+			    }
+			]
+		    }
+		],
+		"example:status": "gs1:Active"
+	    }
+	]
+    }
+}

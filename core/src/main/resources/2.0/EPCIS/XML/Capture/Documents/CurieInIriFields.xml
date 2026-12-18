@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<epcis:EPCISDocument xmlns:epcis="urn:epcglobal:epcis:xsd:2" xmlns:cbv="https://ref.gs1.org/cbv/"
+                     xmlns:example="https://ns.example.com/epcis/" schemaVersion="2.0" creationDate="2024-01-01T00:00:00Z">
+    <EPCISBody>
+        <EventList>
+            <ObjectEvent>
+                <eventTime>2024-01-01T00:00:00Z</eventTime>
+                <eventTimeZoneOffset>+00:00</eventTimeZoneOffset>
+                <epcList>
+                    <epc>https://id.gs1.org/01/09521234000013/21/1</epc>
+                </epcList>
+                <action>OBSERVE</action>
+                <bizStep>example:checking</bizStep>
+                <readPoint>
+                    <id>example:dock1</id>
+                </readPoint>
+                <bizLocation>
+                    <id>geo:42.698334,23.319941</id>
+                </bizLocation>
+                <bizTransactionList>
+                    <bizTransaction type="cbv:BTT-po">example:po1</bizTransaction>
+                </bizTransactionList>
+                <sourceList>
+                    <source type="cbv:my_own_party">example:party1</source>
+                </sourceList>
+                <sensorElementList>
+                    <sensorElement>
+                        <sensorMetadata deviceID="example:dev1"/>
+                        <sensorReport type="gs1:Temperature" value="1"/>
+                    </sensorElement>
+                </sensorElementList>
+                <example:status>gs1:Active</example:status>
+            </ObjectEvent>
+        </EventList>
+    </EPCISBody>
+</epcis:EPCISDocument>
