@@ -1,12 +1,9 @@
 {
     "@context": [
-	"https://ref.gs1.org/standards/epcis/epcis-context.jsonld",
-	{
-	    "schema": "https://schema.org/"
-	}
+	"https://ref.gs1.org/standards/epcis/epcis-context.jsonld"
     ],
     "type": "EPCISDocument",
-    "schemaVersion": "2.0",
+    "schemaVersion": "2.1",
     "creationDate": "2024-11-22T11:30:00+01:00",
     "epcisBody": {
 	"eventList": [
@@ -30,24 +27,18 @@
 		"readPoint": {
 		    "id": "https://id.gs1.org/414/4262431780029"
 		},
-		"gs1:masterDataAvailableFor": [
+		"masterDataAvailableFor": [
 		    {
 			"id": "https://id.gs1.de/01/04012345999969/10/Batch1",
-			"type": "gs1:Product",
-			"expirationDate": "2024-11-20",
-			"schema:countryOfOrigin": "EC"
+			"expirationDate": "2024-11-20"
 		    },
 		    {
 			"id": "https://id.example.com/01/04012345123456/10/LOT1",
-			"type": "gs1:Product",
-			"expirationDate": "2024-11-21",
-			"schema:countryOfOrigin": "PE"
+			"expirationDate": "2024-11-21"
 		    },
 		    {
 			"id": "https://id.gs1.org/414/4262431780029",
-			"locationRole": "BACKROOM",
-			"schema:faxNumber": "+49(0)-12-345-678",
-			"schema:isAccessibleForFree": false
+			"locationRole": "https://ref.gs1.org/voc/LocationRoleType-BACKROOM"
 		    }
 		]
 	    }

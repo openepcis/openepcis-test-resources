@@ -9,7 +9,7 @@
 	}
     ],
     "type": "EPCISDocument",
-    "schemaVersion": "2.0",
+    "schemaVersion": "2.1",
     "creationDate": "2024-11-22T11:30:00+01:00",
     "epcisBody": {
 	"eventList": [
@@ -41,7 +41,7 @@
 			"schema:countryOfOrigin": "EC"
 		    }
 		],
-		"gs1:masterDataAvailableFor": [
+		"masterDataAvailableFor": [
 		    {
 			"id": "https://id.gs1.de/01/04012345999969/10/Batch1",
 			"expirationDate": "2024-11-20",
