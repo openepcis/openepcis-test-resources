@@ -1,0 +1,45 @@
+{
+    "@context": [
+	"https://ref.gs1.org/standards/epcis/epcis-context.jsonld",
+	{
+	    "example": "https://ns.example.com/epcis/"
+	}
+    ],
+    "type": "EPCISDocument",
+    "schemaVersion": "2.0",
+    "creationDate": "2026-12-21T10:00:00Z",
+    "epcisBody": {
+	"eventList": [
+	    {
+		"type": "ObjectEvent",
+		"eventTime": "2026-12-21T09:30:00Z",
+		"eventTimeZoneOffset": "+01:00",
+		"epcList": [
+		    "https://id.gs1.org/01/09521234003007/21/1001"
+		],
+		"action": "OBSERVE",
+		"bizStep": "receiving",
+		"readPoint": {
+		    "id": "https://id.gs1.org/414/9521234000013"
+		},
+		"example:certificate": [
+		    {
+			"id": "https://id.gs1.org/01/09521234003007/10/LOT1",
+			"validUntil": "2026-12-31"
+		    },
+		    {
+			"id": "https://id.gs1.org/414/9521234000013",
+			"validUntil": "2027-06-30",
+			"example:issuer": {
+			    "example:name": "Example Certifier"
+			}
+		    },
+		    {
+			"id": "https://id.gs1.org/01/09521234003007/10/LOT2",
+			"scope": "organic"
+		    }
+		]
+	    }
+	]
+    }
+}

@@ -3,7 +3,7 @@
 	"https://ref.gs1.org/standards/epcis/epcis-context.jsonld"
     ],
     "type": "EPCISDocument",
-    "schemaVersion": "2.0",
+    "schemaVersion": "2.1",
     "creationDate": "2005-07-30T11:30:47.0Z",
     "epcisBody": {
 	"eventList": [
@@ -36,7 +36,7 @@
 			"bizTransaction": "https://transactions.sender.example/inv/XYZ123"
 		    }
 		],
-		"gs1:masterDataAvailableFor": [
+		"masterDataAvailableFor": [
 		    {
 			"id": "https://id.gs1.org/01/09506000134369/10/ABC12345",
 			"regulatoryInformation": [

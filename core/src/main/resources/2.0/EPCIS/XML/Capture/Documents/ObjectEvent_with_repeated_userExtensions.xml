@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<epcis:EPCISDocument xmlns:epcis="urn:epcglobal:epcis:xsd:2"
+                     xmlns:example="https://ns.example.com/epcis/"
+                     schemaVersion="2.0" creationDate="2026-12-21T10:00:00Z">
+    <EPCISBody>
+        <EventList>
+            <ObjectEvent>
+                <eventTime>2026-12-21T09:30:00Z</eventTime>
+                <eventTimeZoneOffset>+01:00</eventTimeZoneOffset>
+                <epcList>
+                    <epc>https://id.gs1.org/01/09521234003007/21/1001</epc>
+                </epcList>
+                <action>OBSERVE</action>
+                <bizStep>urn:epcglobal:cbv:bizstep:receiving</bizStep>
+                <readPoint>
+                    <id>https://id.gs1.org/414/9521234000013</id>
+                </readPoint>
+                <example:certificate>
+                    <id>https://id.gs1.org/01/09521234003007/10/LOT1</id>
+                    <validUntil>2026-12-31</validUntil>
+                </example:certificate>
+                <example:certificate>
+                    <id>https://id.gs1.org/414/9521234000013</id>
+                    <validUntil>2027-06-30</validUntil>
+                    <example:issuer>
+                        <example:name>Example Certifier</example:name>
+                    </example:issuer>
+                </example:certificate>
+                <example:certificate>
+                    <id>https://id.gs1.org/01/09521234003007/10/LOT2</id>
+                    <scope>organic</scope>
+                </example:certificate>
+            </ObjectEvent>
+        </EventList>
+    </EPCISBody>
+</epcis:EPCISDocument>
