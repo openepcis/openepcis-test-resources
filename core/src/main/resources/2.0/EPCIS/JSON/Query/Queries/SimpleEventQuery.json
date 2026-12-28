@@ -11,10 +11,10 @@
 	"OBSERVE"
     ],
     "EQ_bizStep": [
-	"https://ref.gs1.org/cbv/BizStep-shipping"
+	"shipping"
     ],
     "EQ_disposition": [
-	"https://ref.gs1.org/cbv/Disp-in_transit"
+	"in_transit"
     ],
     "EQ_bizLocation": [
 	"https://id.gs1.org/414/9521141123452"
