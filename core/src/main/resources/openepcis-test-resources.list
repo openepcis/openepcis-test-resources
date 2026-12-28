@@ -32,6 +32,10 @@
 /2.0/EPCIS/JSON/Capture/Documents/Combination_of_different_event.json
 /2.0/EPCIS/JSON/Capture/Documents/CurieInIriFields.json
 /2.0/EPCIS/JSON/Capture/Documents/CurieString_document.json
+/2.0/EPCIS/JSON/Capture/Documents/EPCISDocument_with_context_after_events.json
+/2.0/EPCIS/JSON/Capture/Documents/EPCISDocument_with_default_namespace.json
+/2.0/EPCIS/JSON/Capture/Documents/EPCISDocument_with_different_prefix.json
+/2.0/EPCIS/JSON/Capture/Documents/EPCISDocument_with_type_after_events.json
 /2.0/EPCIS/JSON/Capture/Documents/JumbledFieldsOrder.json
 /2.0/EPCIS/JSON/Capture/Documents/Namespaces_at_different_level.json
 /2.0/EPCIS/JSON/Capture/Documents/Namespaces_context_after_type.json
@@ -94,6 +98,10 @@
 /2.0/EPCIS/XML/Capture/Documents/Combination_of_different_event.xml
 /2.0/EPCIS/XML/Capture/Documents/CurieInIriFields.xml
 /2.0/EPCIS/XML/Capture/Documents/CurieString_document.xml
+/2.0/EPCIS/XML/Capture/Documents/EPCISDocument_with_context_after_events.xml
+/2.0/EPCIS/XML/Capture/Documents/EPCISDocument_with_default_namespace.xml
+/2.0/EPCIS/XML/Capture/Documents/EPCISDocument_with_different_prefix.xml
+/2.0/EPCIS/XML/Capture/Documents/EPCISDocument_with_type_after_events.xml
 /2.0/EPCIS/XML/Capture/Documents/JumbledFieldsOrder.xml
 /2.0/EPCIS/XML/Capture/Documents/Namespace_document.xml
 /2.0/EPCIS/XML/Capture/Documents/Namespaces_at_different_level.xml
@@ -144,6 +152,7 @@
 /2.0/EPCIS/XML/Query/TransactionEvent_with_userExtensions.xml
 /2.0/EPCIS/XML/Query/TransformationEvent_with_error_declaration.xml
 /2.0/EPCIS/XML/Query/queryDocument.xml
+/2.1/EPCIS/JSON/Capture/Documents/ObjectEvent.json
 /2.1/EPCIS/JSON/Capture/Documents/ObjectEvent_with_masterDataAvailableFor.json
 /2.1/EPCIS/JSON/Capture/Documents/ObjectEvent_with_masterDataAvailableFor_cbv21_example.json
 /2.1/EPCIS/JSON/Capture/Documents/ObjectEvent_with_masterDataAvailableFor_deforestation.json
@@ -152,3 +161,4 @@
 /2.1/EPCIS/JSON/Capture/Documents/ObjectEvent_with_masterDataAvailableFor_jsonld_keywords.json
 /2.1/EPCIS/JSON/Capture/Documents/ObjectEvent_with_masterDataAvailableFor_mixed_voc.json
 /2.1/EPCIS/JSON/Capture/Documents/ObjectEvent_with_masterDataAvailableFor_very_mixed_voc.json
+/2.1/EPCIS/XML/Capture/Documents/ObjectEvent.xml

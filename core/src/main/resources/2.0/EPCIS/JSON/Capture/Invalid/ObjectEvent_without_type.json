@@ -1,0 +1,28 @@
+{
+  "@context": [
+    "https://ref.gs1.org/standards/epcis/epcis-context.jsonld",
+    {
+      "example": "https://ns.example.com/epcis/"
+    }
+  ],
+  "type": "EPCISDocument",
+  "schemaVersion": "2.0",
+  "creationDate": "2026-12-28T10:00:00.000Z",
+  "epcisBody": {
+    "eventList": [
+      {
+        "eventTime": "2026-12-28T09:30:00.000Z",
+        "eventTimeZoneOffset": "+01:00",
+        "epcList": [
+          "https://id.gs1.org/01/09521141012345/21/2017"
+        ],
+        "action": "OBSERVE",
+        "bizStep": "shipping",
+        "readPoint": {
+          "id": "https://id.gs1.org/414/9520123456788"
+        },
+        "example:note": "Checked at the gate"
+      }
+    ]
+  }
+}

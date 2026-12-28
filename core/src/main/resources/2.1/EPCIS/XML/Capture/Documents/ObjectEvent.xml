@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- EPCIS 2.1 document with the business step cleaning, new in CBV 2.1. -->
+<epcis:EPCISDocument xmlns:epcis="urn:epcglobal:epcis:xsd:2" xmlns:example="https://ns.example.com/epcis/"
+    schemaVersion="2.1" creationDate="2026-12-28T10:00:00.000Z">
+    <EPCISBody>
+        <EventList>
+            <ObjectEvent>
+                <eventTime>2026-12-28T09:30:00.000Z</eventTime>
+                <eventTimeZoneOffset>+01:00</eventTimeZoneOffset>
+                <epcList>
+                    <epc>https://id.gs1.org/01/09521141012345/21/2017</epc>
+                </epcList>
+                <action>OBSERVE</action>
+                <bizStep>https://ref.gs1.org/cbv/BizStep-cleaning</bizStep>
+                <readPoint>
+                    <id>https://id.gs1.org/414/9520123456788</id>
+                </readPoint>
+                <example:note>Checked at the gate</example:note>
+            </ObjectEvent>
+        </EventList>
+    </EPCISBody>
+</epcis:EPCISDocument>
