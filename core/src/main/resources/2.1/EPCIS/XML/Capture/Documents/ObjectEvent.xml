@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- EPCIS 2.1 document with the business step cleaning, new in CBV 2.1. -->
+<!-- EPCIS 2.1 document with the business step cleaning, new in CBV 2.1 (draft, not ratified as of 01/2027). -->
 <epcis:EPCISDocument xmlns:epcis="urn:epcglobal:epcis:xsd:2" xmlns:example="https://ns.example.com/epcis/"
     schemaVersion="2.1" creationDate="2026-12-28T10:00:00.000Z">
     <EPCISBody>
